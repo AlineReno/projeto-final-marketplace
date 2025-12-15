@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "qU3F63zipjg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\aline.reno\\OneDrive - GSW Software\\Área de Trabalho\\Projeto Final Marketplace\\Marketplace.Api\\Marketplace.Api\\Marketplace.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aline.reno\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
+    "C:\\Users\\aline.reno\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
